@@ -1,6 +1,6 @@
 # Распознавание именованных сущностей с BERT
 
-[English version](README.md) · [**Открыть тетрадку 1**](bert_named_entity_recognition_01_RU.ipynb) · [**Открыть тетрадку 2**](bert_named_entity_recognition_02_RU.ipynb)
+[English version](README.md) · [**Открыть полный анализ 1**](bert_named_entity_recognition_01_RU.ipynb) · [**Открыть полный анализ 2**](bert_named_entity_recognition_02_RU.ipynb)
 
 ## Исходная задача
 

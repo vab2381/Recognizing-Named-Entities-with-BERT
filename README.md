@@ -1,6 +1,6 @@
 # Named Entity Recognition with BERT
 
-[Русская версия](README_RU.md) · [**Open notebook 1**](bert_named_entity_recognition_01_EN.ipynb) · [**Open notebook 2**](bert_named_entity_recognition_02_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian, part 1**](bert_named_entity_recognition_01_RU.ipynb) · [**Full analysis in Russian, part 2**](bert_named_entity_recognition_02_RU.ipynb)
 
 ## Business objective
 
