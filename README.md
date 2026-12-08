@@ -41,6 +41,6 @@ WikiANN annotations and Wikipedia text define the scope of the reported evaluati
 
 ## Project materials
 
-- [Exploration and tokenization](bert_named_entity_recognition_01_EN.ipynb)
-- [Training and evaluation](bert_named_entity_recognition_02_EN.ipynb)
+- [English overview — Exploration and tokenization](bert_named_entity_recognition_01_EN.ipynb)
+- [English overview — Training and evaluation](bert_named_entity_recognition_02_EN.ipynb)
 - [Dependencies](requirements.txt) from the original project.
